@@ -1,7 +1,8 @@
 # Q-Mpemba: Schur–Horn Unitary Bounds & Non-Markovian Thermal Acceleration in Spin Chains
 
 **Author:** Subrat Sahu ([@subratsahu3](https://github.com/subratsahu3) · ORCID: [`0009-0003-4409-1389`](https://orcid.org/0009-0003-4409-1389))  
-**Affiliation:** Department of Chemistry, Remuna Degree College (Fakir Mohan University), Balasore, Odisha, India
+**Affiliation:** Department of Chemistry, Remuna Degree College (Fakir Mohan University), Balasore, Odisha, India  
+**Zenodo DOI:** [`10.5281/zenodo.25453598`](https://doi.org/10.5281/zenodo.25453598) · [Live Record](https://zenodo.org/records/25453598) · [Paper Portal](https://subratsahu3.github.io/papers/qmpemba/)
 
 ## Overview
 Exact open-quantum-system study of a **3-qubit Heisenberg XXZ spin chain** coupled to a detailed-balance **Davies thermal bath** ($\beta_{\text{bath}}=2.4$), quantifying:
