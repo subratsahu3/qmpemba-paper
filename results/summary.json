@@ -1,0 +1,31 @@
+{
+  "hamiltonian": {
+    "omega0": 1.0,
+    "J": 0.6,
+    "Delta": 0.8
+  },
+  "beta_bath": 2.4,
+  "beta_hot": 0.35,
+  "beta_cold": 0.6,
+  "liouvillian_gap": 0.021435681176032804,
+  "s_opt": 1.0,
+  "c1_hot_raw": 0.14295959110054174,
+  "c1_cold": 0.09132638845565338,
+  "c1_hot_opt": 0.0832655691635562,
+  "c1_reduction_pct": 41.75587064669447,
+  "coherence_l1_opt_0": 2.5171876548655167e-12,
+  "D0_hot_raw": 0.6306611644113078,
+  "D0_cold": 0.4999440987307862,
+  "D0_hot_opt": 0.7126404941069263,
+  "crossing_time_vs_hot_raw": 3.782563898528392,
+  "crossing_time_trace_vs_cold": 51.3198933096263,
+  "crossing_time_relent_vs_hot_raw": 2.8441130123680445,
+  "crossing_time_trace_nonmarkov": 51.20401763760141,
+  "tau_005_hot_raw": 45.800000000000004,
+  "tau_005_cold": 34.2,
+  "tau_005_hot_opt": 36.4,
+  "tau_005_hot_nm": 36.4,
+  "blp_backflow_measure": 0.0021225555506111937,
+  "nonmarkov_min_eig": 1.6559681831559347e-05,
+  "elapsed_s": 3.322
+}
